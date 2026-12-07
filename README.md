@@ -7,5 +7,6 @@ Versionen bleiben erhalten.
 | Tool | Ordner | Neueste Version | Was es macht |
 |---|---|---|---|
 | WLAN-Passwörter | [`wlan-passwoerter/`](wlan-passwoerter/) | V1 | Zeigt alle gespeicherten WLANs mit Passwort an, auf Wunsch als Textdatei |
+| Projekt holen | [`projekt-holen/`](projekt-holen/) | V1 | Holt einen Projektordner von GitHub auf den PC – mit Auswahlfenster für den Zielordner |
 
 Weitere Tools: https://vrilyassluxion.github.io/tools/
