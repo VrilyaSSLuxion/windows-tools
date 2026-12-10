@@ -1,12 +1,38 @@
-# VrilyaSS · Windows-Tools
+<p align="center"><img src="wlan-passwoerter/img/logo.png" width="90" alt=""> &nbsp; <img src="projekt-holen/img/logo.png" width="90" alt=""></p>
 
-Kleine Windows-Helfer als Bat- und PowerShell-Skripte. Jedes Tool hat einen
-eigenen Ordner; jede Version ist eine eigene Datei (`_v1`, `_v2`, …), alte
-Versionen bleiben erhalten.
+<h1 align="center">VrilyaSS · Windows-Tools</h1>
+<p align="center"><b>Kleine Helfer für Windows</b><br>
+Bat- und PowerShell-Skripte – ein Doppelklick, kein Code eintippen.</p>
 
-| Tool | Ordner | Neueste Version | Was es macht |
-|---|---|---|---|
-| WLAN-Passwörter | [`wlan-passwoerter/`](wlan-passwoerter/) | V1 | Zeigt alle gespeicherten WLANs mit Passwort an, auf Wunsch als Textdatei |
-| Projekt holen | [`projekt-holen/`](projekt-holen/) | V1 | Holt einen Projektordner von GitHub auf den PC – mit Auswahlfenster für den Zielordner |
+<p align="center">
+<a href="https://vrilyassluxion.github.io/windows-tools/">Alle Windows-Programme auf der Website</a> ·
+<a href="https://vrilyassluxion.github.io/tools/">Trading Tools</a> ·
+<a href="README.en.md">English</a>
+</p>
 
-Weitere Tools: https://vrilyassluxion.github.io/tools/
+---
+
+## Tools
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="wlan-passwoerter/"><img src="wlan-passwoerter/img/karte-de.png" alt="WLAN-Passwörter"></a><br>
+<sub><a href="https://github.com/VrilyaSSLuxion/windows-tools/raw/main/wlan-passwoerter/WLAN-Passwoerter_v1.bat"><b>⬇ Download V1</b></a> · <a href="wlan-passwoerter/">Beschreibung</a> · <a href="wlan-passwoerter/CHAT-ZUSAMMENFASSUNG.md">Wie es gebaut wurde</a></sub></td>
+<td width="50%" valign="top"><a href="projekt-holen/"><img src="projekt-holen/img/karte-de.png" alt="Projekt holen"></a><br>
+<sub><a href="https://github.com/VrilyaSSLuxion/windows-tools/raw/main/projekt-holen/Projekt-Holen_v1.bat"><b>⬇ Download V1</b></a> · <a href="projekt-holen/">Beschreibung</a></sub></td>
+</tr>
+</table>
+
+## Größere Windows-Programme (eigene Repos)
+
+[AAACHILM](https://github.com/VrilyaSSLuxion/AAACHILM-Smartphone-App-Uebersicht) ·
+[VrilyaSS Ticker](https://github.com/VrilyaSSLuxion/ticker) ·
+[Fib Overlay](https://github.com/VrilyaSSLuxion/fib-overlay) ·
+[ARGOS-Tracker](https://github.com/VrilyaSSLuxion/ARGOS-Tracker) ·
+[A3 – All Accounts App](https://github.com/VrilyaSSLuxion/A3-All-Accounts-App)
+
+## Regeln in diesem Repo
+
+- Jedes Tool hat einen eigenen Ordner, jede Version eine eigene Datei (`_v1`, `_v2` …) – alte bleiben erhalten.
+- Gespeicherte Passwort-Listen (`.txt`) werden nie hochgeladen (`.gitignore`).
+- Projektordner für Claude Code liegen jeweils unter `<tool>/projekt/` und lassen sich mit **Projekt holen** auf jeden PC holen.
