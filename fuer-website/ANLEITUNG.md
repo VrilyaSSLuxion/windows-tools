@@ -11,3 +11,9 @@ Fear-&-Greed-Programmordner (Ordner mit `server.mjs`, Quelle `site/www/windows-t
    (`img/wlan-passwoerter/…`, `img/projekt-holen/…`).
 4. Seite lokal ansehen, dann committen und pushen; das Programm veröffentlicht sie.
 5. Prüfen: https://vrilyassluxion.github.io/windows-tools/ zeigt 4 Karten.
+
+## Nachtrag 10.12.2026: Zwischenablage-Programme
+6. Zusätzlich die Einträge aus `eintraege-zwischenablage.js` (Ditto, CopyQ) ans Ende
+   des Programm-Arrays einfügen und `img/ditto/`, `img/copyq/` mitkopieren.
+   Prüfen, ob die Seite leere `images`/`versions` verträgt; sonst Bildbereich und
+   Versionsliste für diese Karten ausblenden. Es sind Fremdprogramme – Hinweis bleibt.
