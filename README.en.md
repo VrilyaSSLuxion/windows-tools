@@ -10,3 +10,6 @@
 <td width="50%" valign="top"><a href="projekt-holen/README.en.md"><img src="projekt-holen/img/karte-en.png" alt="Fetch project"></a></td>
 </tr>
 </table>
+
+**[🛠️ Windows Repair Tool](https://github.com/VrilyaSSLuxion/Windows-Repair-Tool)** – repairs damaged Windows system files from a menu using DISM + SFC (DISM first, then SFC). Separate repo, German interface.<br>
+<sub><a href="https://github.com/VrilyaSSLuxion/Windows-Repair-Tool/raw/main/RepairTool.bat"><b>⬇ Download</b></a> · <a href="https://github.com/VrilyaSSLuxion/Windows-Repair-Tool#readme">Description</a></sub>

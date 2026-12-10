@@ -23,6 +23,9 @@ Bat- und PowerShell-Skripte – ein Doppelklick, kein Code eintippen.</p>
 </tr>
 </table>
 
+**[🛠️ Windows Repair Tool](https://github.com/VrilyaSSLuxion/Windows-Repair-Tool)** – repariert beschädigte Windows-Systemdateien per Menü mit DISM + SFC (erst DISM, dann SFC). Eigenes Repo.<br>
+<sub><a href="https://github.com/VrilyaSSLuxion/Windows-Repair-Tool/raw/main/RepairTool.bat"><b>⬇ Download</b></a> · <a href="https://github.com/VrilyaSSLuxion/Windows-Repair-Tool#readme">Beschreibung</a></sub>
+
 ## Größere Windows-Programme (eigene Repos)
 
 [AAACHILM](https://github.com/VrilyaSSLuxion/AAACHILM-Smartphone-App-Uebersicht) ·
