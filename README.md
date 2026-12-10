@@ -1,4 +1,4 @@
-<p align="center"><img src="wlan-passwoerter/img/logo.png" width="90" alt=""> &nbsp; <img src="projekt-holen/img/logo.png" width="90" alt=""></p>
+<p align="center"><img src="wlan-passwoerter/img/logo.png" width="90" alt=""> &nbsp; <img src="projekt-holen/img/logo.png" width="90" alt=""> &nbsp; <img src="https://github.com/VrilyaSSLuxion/Windows-Repair-Tool/raw/main/img/logo.png" width="90" alt=""></p>
 
 <h1 align="center">VrilyaSS · Windows-Tools</h1>
 <p align="center"><b>Kleine Helfer für Windows</b><br>
@@ -21,10 +21,12 @@ Bat- und PowerShell-Skripte – ein Doppelklick, kein Code eintippen.</p>
 <td width="50%" valign="top"><a href="projekt-holen/"><img src="projekt-holen/img/karte-de.png" alt="Projekt holen"></a><br>
 <sub><a href="https://github.com/VrilyaSSLuxion/windows-tools/raw/main/projekt-holen/Projekt-Holen_v1.bat"><b>⬇ Download V1</b></a> · <a href="projekt-holen/">Beschreibung</a></sub></td>
 </tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/VrilyaSSLuxion/Windows-Repair-Tool"><img src="https://github.com/VrilyaSSLuxion/Windows-Repair-Tool/raw/main/img/karte-de.png" alt="Windows Repair Tool"></a><br>
+<sub><a href="https://github.com/VrilyaSSLuxion/Windows-Repair-Tool/raw/main/RepairTool.bat"><b>⬇ Download V1</b></a> · <a href="https://github.com/VrilyaSSLuxion/Windows-Repair-Tool#readme">Beschreibung</a></sub></td>
+<td width="50%"></td>
+</tr>
 </table>
-
-**[🛠️ Windows Repair Tool](https://github.com/VrilyaSSLuxion/Windows-Repair-Tool)** – repariert beschädigte Windows-Systemdateien per Menü mit DISM + SFC (erst DISM, dann SFC). Eigenes Repo.<br>
-<sub><a href="https://github.com/VrilyaSSLuxion/Windows-Repair-Tool/raw/main/RepairTool.bat"><b>⬇ Download</b></a> · <a href="https://github.com/VrilyaSSLuxion/Windows-Repair-Tool#readme">Beschreibung</a></sub>
 
 ## Größere Windows-Programme (eigene Repos)
 
